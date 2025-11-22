@@ -1,0 +1,3 @@
+a="HANES"
+b=input("ENTER A STR")
+print(b)
