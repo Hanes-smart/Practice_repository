@@ -1,0 +1,3 @@
+x = int(input("Enter the program no: "))
+if x == 1:
+
